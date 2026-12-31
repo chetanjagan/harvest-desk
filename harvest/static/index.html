@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harvest Desk</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232E1437'/><path d='M16 5c6 5 8 10 8 14a8 8 0 0 1-16 0c0-4 2-9 8-14z' fill='%23F2B22B'/></svg>">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<aside id="side" aria-label="Documents and agents">
+  <div class="brand">
+    <svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1c7.500 6 11 12 11 17a11 11 0 0 1-22 0C1 13 4.500 7 12 1z"/></svg>
+    <h1>Harvest Desk</h1>
+  </div>
+  <section>
+    <button id="new" type="button">New chat</button>
+    <ul id="chats"></ul>
+  </section>
+  <section>
+    <h2>Documents</h2>
+    <ul id="docs"></ul>
+    <label class="add" id="drop">
+      <input type="file" id="file" accept=".pdf,.md,.txt" multiple>
+      <span>Add documents</span>
+      <small>PDF, Markdown or text. Drop files here.</small>
+    </label>
+    <p id="note" role="status"></p>
+  </section>
+  <section>
+    <h2>Agents</h2>
+    <div id="agents"></div>
+    <p class="local">Everything runs on this computer.</p>
+  </section>
+</aside>
+
+<main>
+  <div id="problem" role="alert" hidden></div>
+  <div id="thread">
+    <div id="empty">
+      <p class="lead">Ask about your harvest documents. One agent finds the pages, one checks the facts, one writes the answer.</p>
+      <div id="starters"></div>
+    </div>
+  </div>
+  <form id="ask">
+    <textarea id="q" rows="1" maxlength="2000" aria-label="Your question" placeholder="Ask about grades, prices, transport or storage"></textarea>
+    <select id="lang" aria-label="Answer language"></select>
+    <button id="go" type="submit">Ask</button>
+  </form>
+</main>
+
+<aside id="source" aria-label="Source passage" hidden>
+  <button id="close" type="button">Close</button>
+  <h2 id="s-head"></h2>
+  <p id="s-doc"></p>
+  <div id="s-text"></div>
+</aside>
+<script src="/static/app.js"></script>
+</body>
+</html>

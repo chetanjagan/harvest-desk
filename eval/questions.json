@@ -1,0 +1,22 @@
+[
+  {"question": "What grade is maize at 15% moisture?", "expect": ["grade b"]},
+  {"question": "What grade is soybean at 11.5% moisture and 1% foreign matter?", "expect": ["grade a"]},
+  {"question": "How low can the negotiation assistant go without asking the farmer?", "expect": ["4%"]},
+  {"question": "How soon must a buyer raise a quality dispute?", "expect": ["12 hours"]},
+  {"question": "Can I send Grade B maize in an open truck in July?", "expect": ["not allowed|covered|tarpaulin|cannot|can't"]},
+  {"question": "Which truck do I need for 14 tonnes, and what does it cost per kilometre?", "expect": ["medium", "48"]},
+  {"question": "I have 12 tonnes of maize at 15.5% moisture and we agreed ₹2,200 per quintal. What will I be paid in total?", "expect": ["258600"]},
+  {"question": "Soybean at 13% moisture with an agreed price of ₹4,500 per quintal. What is the price per quintal after the deduction?", "expect": ["4420"]},
+  {"question": "What does a small truck cost for a 90 kilometre trip?", "expect": ["3500"]},
+  {"question": "The agreed amount is ₹2,00,000. How much does the farmer receive within 24 hours of loading?", "expect": ["140000"]},
+  {"question": "How long can maize at 15% moisture stay in storage?", "expect": ["10 days"]},
+  {"question": "What is the maize price in Chicago today?", "expect": null},
+  {"question": "What is the deduction for Grade B wheat?", "expect": null},
+  {"question": "How much does crop insurance cost per hectare?", "expect": null},
+  {"question": "What grade is paddy at 16% moisture?", "expect": ["grade b"], "new": true},
+  {"question": "How much does a large truck cost for a 100 kilometre trip?", "expect": ["6200"], "new": true},
+  {"question": "How long does the warehouse stay closed after fumigation?", "expect": ["7 days|seven days"], "new": true},
+  {"question": "Will you accept maize at 19% moisture?", "expect": ["not accept|no,|dried|cannot"], "new": true},
+  {"question": "What does the collective charge the farmer as a service fee?", "expect": ["no fee|nothing|not charge|no service fee"], "new": true},
+  {"question": "What is the GST rate on maize?", "expect": null, "new": true}
+]
